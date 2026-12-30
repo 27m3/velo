@@ -21,14 +21,14 @@
   const copy = $('#copy'); copy.addEventListener('click', async () => { try { await navigator.clipboard.writeText($('#sha').textContent); copy.textContent = T.copied; } catch { getSelection().selectAllChildren($('#sha')); } setTimeout(() => copy.textContent = T.copy, 1800); });
 }
 
-// motion on or off: the visitor's own choice comes before the system's wish
+// motion is on for everybody; the button at the bottom turns it off and the choice is remembered
 {
   const T = JSON.parse(document.querySelector('#words').textContent), on = document.documentElement.classList.contains('m');
   for (const b of document.querySelectorAll('[data-motion]')) {
     const s = b.querySelector('span'); if (s) s.textContent = on ? T.on : T.off;
     b.addEventListener('click', () => {
-      const want = b.dataset.motion || (on ? 'off' : 'on'), u = new URL(location.href); u.hash = ''; u.searchParams.delete('motion'); try { localStorage.setItem('velo-motion', want); } catch { u.searchParams.set('motion', want); }
-      if ((want === 'on') === on) document.documentElement.classList.remove('ask'); else if (u.href === location.href) location.reload(); else location.replace(u);
+      const want = on ? 'off' : 'on', u = new URL(location.href); u.hash = ''; u.searchParams.delete('motion'); try { localStorage.setItem('velo-motion', want); } catch { u.searchParams.set('motion', want); }
+      if (u.href === location.href) location.reload(); else location.replace(u);
     });
   }
   const c = document.querySelector('#clock'); c.textContent = new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });

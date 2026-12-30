@@ -12,7 +12,6 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,svg{display:block;max-width:100%
 .wrap{width:min(1240px,100% - 2*max(5vw,18px));margin-inline:auto}
 .mu{color:var(--mu)}
 :focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:8px}
-
 /* no bar: it lies on the sky and stays at the top of the page */
 header{position:absolute;inset:0 0 auto;z-index:3}
 header .wrap{display:flex;align-items:center;gap:8px;height:92px}
@@ -23,16 +22,13 @@ header a:not(.brand,.go):hover{color:var(--ink);background:#ffffff12}
 .go{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:10px 20px;border-radius:12px;border:1px solid #ffffff4d;background:linear-gradient(135deg,var(--go),var(--go2));color:#fff;font-weight:600;text-decoration:none;white-space:nowrap;transition:filter .15s}
 .go:hover{filter:brightness(1.12)}.go.big{min-height:56px;padding:14px 28px;font-size:18px;border-radius:15px}
 header .go{padding:8px 16px;font-size:16px;margin-inline-start:6px}
-
 .hero{padding:calc(92px + clamp(28px,4.4vw,64px)) 0 clamp(48px,6vw,96px)}
 .lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
 .lead p{font-size:19px;color:#d3dcf2}.act{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:22px}.act small{font-size:15px;color:#c3cee8}
 .win{width:100%;height:auto;border-radius:14px;box-shadow:0 0 0 1px #ffffff2e,0 40px 90px -20px #000a}
-
 .sec{padding-block:clamp(56px,8vw,120px)}
 .two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}.two.b{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
 .txt>*+*{margin-top:18px}.txt p{max-width:36em}.txt .mu{font-size:16px}
-
 /* the demonstration */
 .stage{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px #ffffff24,0 30px 70px -20px #000a}
 .stage{aspect-ratio:16/9}.land,.land>*{position:absolute;inset:0;width:100%;height:100%}.land img{object-fit:cover}[dir=rtl] .land{transform:scaleX(-1)}
@@ -51,34 +47,26 @@ header .go{padding:8px 16px;font-size:16px;margin-inline-start:6px}
 .low{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;color:var(--mu);font-size:16px}
 .btn{min-height:44px;padding:8px 18px;border-radius:12px;border:1px solid var(--edge);background:var(--pane);color:var(--ink);font:inherit;font-size:16px;cursor:pointer}.btn:hover{background:#ffffff24}
 .note{font-size:14px;color:var(--mu);margin-top:12px}
-
 .pts{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}.pts li{padding:14px 0;border-bottom:1px solid var(--line)}.pts b{font-weight:600}.pts span{color:var(--mu)}
-
 .calm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,6vw,96px);align-items:center;border-block:1px solid var(--line);padding-block:clamp(40px,5vw,72px)}
 .fig{font:600 clamp(76px,10.5vw,150px)/1 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;letter-spacing:-.045em;white-space:nowrap}.fig small{font-size:.38em;letter-spacing:-.01em;margin-inline-start:.16em;color:var(--ice)}
-
-
 ol{list-style:none;counter-reset:n;margin:32px 0 0;padding:0}ol li{counter-increment:n;display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px;padding:18px 0;border-top:1px solid var(--line)}ol li::before{content:counter(n);grid-row:span 2;font:600 26px/1.15 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;color:var(--ice)}ol p{color:var(--mu);font-size:16px}.tip{font-size:16px;padding-top:18px;border-top:1px solid var(--line)}
 .box{padding:clamp(22px,3vw,34px);border-radius:20px;border:1px solid var(--edge);background:var(--pane)}.box .go{width:100%;margin-top:4px}
 dl{margin:22px 0 0;font-size:16px}dl div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-top:1px solid var(--line)}dt{color:var(--mu);flex:none}dd{margin:0;text-align:end}
 .sha{margin-top:4px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;color:var(--mu)}code{font:13.5px/1.6 Consolas,ui-monospace,monospace;overflow-wrap:anywhere;color:var(--ink);unicode-bidi:isolate;direction:ltr}.sha code{display:block;margin:4px 0 12px;text-align:left}
 kbd{font:14.5px Consolas,ui-monospace,monospace;padding:2px 7px;border-radius:6px;background:#ffffff1a;color:var(--ink);unicode-bidi:isolate}
-
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:15px;color:var(--mu)}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}footer a{padding-block:10px}
 @media(max-width:900px){.lead,.two,.two.b,.calm{grid-template-columns:minmax(0,1fr)}.two.b .txt{order:-1}header a.sub{display:none}}
 @media(max-width:560px){body{font-size:16px}header .wrap{height:76px}.lead p{font-size:17px}.go.big{width:100%}header .go{display:none}.asm .win{width:auto;max-width:none;height:min(104vw,430px)}.crop{overflow:hidden;margin-inline-end:calc(-1*max(5vw,18px));border-radius:14px}.crop .win{border-radius:14px}.menu{top:62px}.menu button{min-height:38px;padding-block:5px}.stage{aspect-ratio:auto;height:330px}}
 @media(prefers-reduced-motion:reduce){html:not(.m){scroll-behavior:auto}html:not(.m) *{transition:none!important}}
-
 /* the sky: three soft lights behind everything */
 .sky{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}.sky i{position:absolute;width:110vmax;height:110vmax;margin:-55vmax;will-change:transform}
 .sky i:nth-child(1){left:12%;top:26%;background:radial-gradient(closest-side,#2a5ed07a,#2a5ed000)}.sky i:nth-child(2){left:74%;top:4%;width:74vmax;height:74vmax;margin:-37vmax;background:radial-gradient(closest-side,#1f8fb361,#1f8fb300)}.sky i:nth-child(3){left:92%;top:92%;background:radial-gradient(closest-side,#5a35b85c,#5a35b800)}
 [dir=rtl] .sky{transform:scaleX(-1)}
-
 /* the pointer: the two folded blades of the V */
 @media(hover:hover) and (pointer:fine){html,a,button{cursor:url(img/cursor.png) 3 3,auto;cursor:image-set(url(img/cursor.png) 1x,url(img/cursor-2x.png) 2x) 3 3,auto}}
 #halo{position:fixed;left:0;top:0;z-index:9;pointer-events:none;border:1px solid #a9cbff80;background:radial-gradient(circle at 35% 25%,#ffffff2b,#7f9df914 60%,#6c87f726);opacity:0;transition:opacity .25s,border-color .2s,background-color .2s;will-change:transform}
 #halo.on{opacity:1}#halo.hug{border-color:#d6e6ff;background-color:#ffffff14}
-
 /* what a page that stands still leaves out */
 .pc,.plate,.mini,.bar,.base,.edge,.join{display:none}
 .asm,.wipe{position:relative}html:not(.m) .asm{width:min(1240px,100% - 2*max(5vw,18px));margin-inline:auto}.track{width:min(1240px,100% - 2*max(5vw,18px));margin:40px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
@@ -86,10 +74,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:15px;color
 .bit{display:flex;flex-wrap:wrap;gap:10px;align-items:center;align-content:center;min-height:104px;margin-bottom:auto;padding-bottom:22px}
 .chip{padding:9px 14px;border-radius:12px;border:1px solid var(--edge);background:#ffffff14;font-size:15px;white-space:nowrap}.chip em{font-style:normal;color:var(--mu)}.chip.old{color:var(--mu);text-decoration:line-through;background:none}.chip.low{color:var(--ice)}
 .bit.col{flex-direction:column;align-items:flex-start;justify-content:center}.to{width:26px;height:2px;border-radius:2px;background:linear-gradient(90deg,#4a44c8,#8fc7ff)}[dir=rtl] .to{transform:scaleX(-1)}
-.ask{display:none}.ask .ask,html.ask .ask{position:fixed;z-index:8;inset-inline:16px;bottom:16px;margin-inline:auto;width:fit-content;max-width:min(640px,100% - 32px);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:center;padding:12px 14px 12px 20px;border-radius:20px;border:1px solid var(--edge);background:#141c3af2;box-shadow:0 20px 50px #000a;font-size:15px}.ask p{flex:1 1 260px}
-html.ask{display:block}
-footer .btn{font-size:15px}.btn.bare{border-color:#0000;background:none;color:var(--mu)}.btn.bare:hover{color:var(--ink);background:#ffffff14}
-
+footer .btn{font-size:15px}
 /* ---- the page in motion ---- */
 .m{--g:max(5vw,18px)}
 .m .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;overflow:clip}
