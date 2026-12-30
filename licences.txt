@@ -1,0 +1,10 @@
+Velo uses these programs, each under its own licence:
+- yt-dlp (Unlicense)            https://github.com/yt-dlp/yt-dlp
+- FFmpeg 9.1, gyan.dev build (GPL v3)  https://www.gyan.dev/ffmpeg/builds/
+    source: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz   licence: https://www.gnu.org/licenses/gpl-3.0.txt
+- libtorrent (BSD)              https://libtorrent.org
+- Python (PSF)                  https://www.python.org
+- OpenSSL (Apache 2.0)          https://www.openssl.org
+- curl_cffi, curl-impersonate, cffi, Brotli, urllib3, charset-normalizer (MIT)
+- PyCryptodome (BSD, public domain), Requests (Apache 2.0), idna and websockets (BSD), certifi (MPL 2.0)
+- QuickJS-ng (MIT)              https://github.com/quickjs-ng/quickjs
