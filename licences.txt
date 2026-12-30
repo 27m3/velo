@@ -1,7 +1,8 @@
 Velo uses these programs, each under its own licence:
 - yt-dlp (Unlicense)            https://github.com/yt-dlp/yt-dlp
-- FFmpeg 9.1, gyan.dev build (GPL v3)  https://www.gyan.dev/ffmpeg/builds/
-    source: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz   licence: https://www.gnu.org/licenses/gpl-3.0.txt
+- FFmpeg 9.1 (LGPL 2.1 or later), built for Velo with only the parts it needs, by the script ffmpeg-build.sh beside this file
+    source: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz   licence: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+    inside it: LAME 3.100 (LGPL 2) https://lame.sourceforge.io, zlib 1.4 https://zlib.net, libxml2 2.15.4 (MIT) https://gitlab.gnome.org/GNOME/libxml2
 - libtorrent (BSD)              https://libtorrent.org
 - Python (PSF)                  https://www.python.org
 - OpenSSL (Apache 2.0)          https://www.openssl.org
